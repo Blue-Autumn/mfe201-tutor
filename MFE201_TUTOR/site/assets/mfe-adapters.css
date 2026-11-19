@@ -1,0 +1,54 @@
+/* MFE content and accessibility adapters over the unchanged RBE203 baseline. */
+/* Geometry retains the current location when extensions flatten backgrounds. */
+.sidebar .lesson-nav a{border-inline-start:0 none;padding-inline-start:14px}
+.sidebar .lesson-nav a[aria-current=page]{border-inline-start:3px solid currentColor;padding-inline-start:11px}
+.sidebar .reading-priority-mark{display:block;flex:none;overflow:visible}
+::highlight(mfe-notes){background:#f3dd87;color:#263e37}
+.small{font-size:12px;color:var(--muted);line-height:1.8}
+.citations{margin:12px 0;font-size:13px}
+.citations button{cursor:pointer;font-family:inherit}
+.lesson-section{scroll-margin-top:30px}
+.lesson-section>svg,.lesson-section>figure>svg{display:block;max-width:100%;height:auto}
+.lesson-section>table{margin:22px 0;background:var(--surface);border:1px solid var(--line)}
+.lesson-section math{font-family:"Cambria Math","STIX Two Math",serif}
+.lesson-section math[display=block]{overflow-x:auto;padding:10px 0}
+.inline-widget>h3{font-size:22px;margin:0 0 8px}
+.inline-widget>svg{display:block;width:100%;height:auto;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+.inline-widget input[type=range]{accent-color:var(--green);max-width:100%}
+.mfe-discussion-toggle{border:1px solid #bbccba;background:#e7eee3;color:var(--green);padding:4px 12px;border-radius:5px;font-size:12px;cursor:pointer}
+#note-status{font-size:11px;color:#7b5739;line-height:1.8;margin:13px 0;min-height:20px}
+.study-item>p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+.banner{font-size:12px;color:var(--rust);border-bottom:1px solid var(--line);padding:10px 0}
+@media(min-width:1180px){.mfe-discussion-toggle{display:none}}
+@media(max-width:720px){
+  body[data-page] .source-viewer[open]{grid-template-columns:minmax(0,1fr)}
+  body[data-page] .source-viewer header{flex-direction:column;align-items:stretch;gap:8px;padding:10px 12px}
+  body[data-page] .source-viewer h2{max-width:100%;font-size:12px;overflow-wrap:anywhere}
+  body[data-page] .viewer-controls{flex-wrap:wrap;gap:5px;min-width:0}
+  body[data-page] .viewer-controls button{padding:5px 8px;font-size:12px}
+  body[data-page] .zoom-status{min-width:38px;font-size:11px}
+  body[data-page] .viewer-help{font-size:10px;padding:7px 10px}
+}
+
+/* Formula guide */
+.formula-relations { display:grid; gap:.8rem; margin:1.1rem 0 1.5rem; border-inline-start:3px solid currentColor; padding:.35rem 1rem; }
+.formula-relation small { display:block; font-size:.85rem; }
+.formula-relation .katex-display { margin:.2rem 0 .35rem; }
+.formula-relation .katex-display > .katex { text-align:left; }
+body[data-chapter="公式手册"] .katex-display { overflow-x:auto; overflow-y:hidden; padding:.35em .1em; }
+body[data-chapter="公式手册"] .formula-math { font-size:1.12rem; }
+.formula-index-list { padding-left:1.3rem; }
+.formula-index-list li { margin-bottom:1.8rem; }
+body[data-chapter="公式手册"] .formula-index-list .formula-relations { margin:.45rem 0; }
+
+/* Keep broad equations and source tables inside the lesson on narrow screens. */
+@media (max-width: 720px) {
+  article .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: .2em .1em;
+  }
+  article .katex-display > .katex { text-align: left; }
+  article .katex-display .katex { font-size: 1em; }
+  article .lesson-section table { display: block; overflow-x: auto; max-width: 100%; }
+}

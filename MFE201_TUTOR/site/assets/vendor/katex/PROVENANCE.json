@@ -1,0 +1,8 @@
+{
+  "package": "katex",
+  "version": "0.16.22",
+  "registry": "https://registry.npmjs.org/katex/0.16.22",
+  "tarball_sha1": "d2b3d66464b1e6d69e6463b28a86ced5a02c5ccd",
+  "license": "MIT",
+  "local_css_change": "Only woff2 font sources retained; JS unmodified."
+}
